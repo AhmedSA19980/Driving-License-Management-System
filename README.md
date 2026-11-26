@@ -1,8 +1,7 @@
-# Driving License Management System
+# Driving License Management System  (DVLS)
 
 ### 
 
-# Driving & Vehicle License Department (DVLD)
 
 ## 1. Project Overview
 
